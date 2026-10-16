@@ -144,6 +144,7 @@ enum rtaudio_api {
   RTAUDIO_API_LINUX_ALSA,     /*!< The Advanced Linux Sound Architecture API. */
   RTAUDIO_API_UNIX_JACK,      /*!< The Jack Low-Latency Audio Server API. */
   RTAUDIO_API_LINUX_PULSE,    /*!< The Linux PulseAudio API. */
+  RTAUDIO_API_LINUX_PIPEWIRE, /*!< The Linux PipeWire API. */
   RTAUDIO_API_LINUX_OSS,      /*!< The Linux Open Sound System API. */
   RTAUDIO_API_WINDOWS_ASIO,   /*!< The Steinberg Audio Stream I/O API. */
   RTAUDIO_API_WINDOWS_WASAPI, /*!< The Microsoft WASAPI API. */
